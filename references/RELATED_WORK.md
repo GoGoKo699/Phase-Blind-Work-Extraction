@@ -11,7 +11,7 @@
 
 ## Changing phases
 
-The [phase-train analysis](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md) supplies the matched laws and the fixed-input entropy benchmark. The entropy bound constrains every unitary. A bound on the entropy of the reset pattern alone would give no implementation on a line. The [hidden-cut construction](../science/hidden-cuts.md) handles the rejected projection, including reversible use of the train as workspace. The antipodal argument above extends to every globally rotation-invariant path law.
+The [phase-train analysis](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/8f6c209e8e6608a2f788737e0bb893edcaaf7826/science/pure-train.md) supplies the matched laws and the fixed-input entropy benchmark. The entropy bound constrains every unitary. A bound on the entropy of the reset pattern alone would give no implementation on a line. The [hidden-cut construction](../science/hidden-cuts.md) handles the rejected projection, including reversible use of the train as workspace. The antipodal argument above extends to every globally rotation-invariant path law.
 
 ## Educational sources
 

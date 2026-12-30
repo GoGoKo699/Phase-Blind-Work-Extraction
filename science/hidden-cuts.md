@@ -88,7 +88,7 @@ since $p\le\kappa/2$ and $q=O(\sqrt M)$. This proves the reset upper bound. Char
 
 ## Why Brownian drift resists discharge
 
-For the path-averaged state every allowed circuit preserves entropy. Subadditivity, single-spin dephasing and concavity of binary entropy h in nats give $S(\rho_n)\le n h(e)$ for output energy per spin e. The [pure-train entropy proof](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md) gives entropy density $(\pi/4+o(1))\sqrt\kappa$. Substitution of $e=C\sqrt\kappa/\ln(1/\kappa)$ gives $h(e)\sim(C/2)\sqrt\kappa$, proving the stated lower bound.
+For the path-averaged state every allowed circuit preserves entropy. Subadditivity, single-spin dephasing and concavity of binary entropy h in nats give $S(\rho_n)\le n h(e)$ for output energy per spin e. The [pure-train entropy proof](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/8f6c209e8e6608a2f788737e0bb893edcaaf7826/science/pure-train.md) gives entropy density $(\pi/4+o(1))\sqrt\kappa$. Substitution of $e=C\sqrt\kappa/\ln(1/\kappa)$ gives $h(e)\sim(C/2)\sqrt\kappa$, proving the stated lower bound.
 
 Even the [finite bridge estimate (B47)–(B53)](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/befea60861540dff3ee5fecb29f1dab347e70d02/science/brownian-capacity.md) suffices for the separation. Conditioning on unwrapped endpoints gives independent bridges of length $L=\lceil\sqrt{1+1/\kappa}\rceil$. The pure input yields the normalized bridge Gram matrix, of purity at most 89/96. Averaging back the endpoint rotations cannot decrease entropy. Thus each complete bridge supplies at least $\ln(96/89)$ nats. Endpoint information never enters the work circuit.
 

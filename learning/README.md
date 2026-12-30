@@ -8,7 +8,7 @@ John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~wat
 
 Try a cut between spins two and three. Its input ψ is invariant under exchanging spins one and two. Pψ is invariant under all permutations, so the rejected vector ψ − Pψ is still symmetric on the first pair. This is the step that permits [a second compression](../science/hidden-cuts.md) without being told which spins still agree.
 
-Theorem 5.24 bounds the entropy of the averaged output by the sum of its single-spin entropies. Dephasing in the energy basis bounds each by the binary entropy at that spin's excitation probability. The [Brownian calculation](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md) shows how this creates an energy floor even without a gate limit.
+Theorem 5.24 bounds the entropy of the averaged output by the sum of its single-spin entropies. Dephasing in the energy basis bounds each by the binary entropy at that spin's excitation probability. The [Brownian calculation](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/8f6c209e8e6608a2f788737e0bb893edcaaf7826/science/pure-train.md) shows how this creates an energy floor even without a gate limit.
 
 ### The original circuit route
 
@@ -82,6 +82,6 @@ The preparation and passive limit must be clear before a locality bound has mean
 
 **M29 · Who pays for the flags?** Combine the two triple encodings with the depth accounting of M24–M25. Explain why the second pass borrows from different triples and why the headers count in full. [Internal workspace](../science/hidden-cuts.md#where-the-zeros-come-from)
 
-**M30 · Can matching three-spin data fix the work yield?** Combine M18 and M26–M29. Weight the zero-, one- and multiple-cut costs, then invert binary entropy for the Brownian train. State the limit order and distinguish mean extraction from deterministic work. [Separation](../science/hidden-cuts.md) · [Entropy benchmark](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md)
+**M30 · Can matching three-spin data fix the work yield?** Combine M18 and M26–M29. Weight the zero-, one- and multiple-cut costs, then invert binary entropy for the Brownian train. State the limit order and distinguish mean extraction from deterministic work. [Separation](../science/hidden-cuts.md) · [Entropy benchmark](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/8f6c209e8e6608a2f788737e0bb893edcaaf7826/science/pure-train.md)
 
 [Overview](../README.md) · [Research sources](../references/RELATED_WORK.md) · [Finite checks](../verification/check.py)

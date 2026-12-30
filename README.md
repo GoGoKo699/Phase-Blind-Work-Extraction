@@ -20,7 +20,7 @@ Brownian phase drift and occasional resets can agree on every set of three spins
 
 At depth proportional to $\kappa^{-2/3}$, [one reversible circuit for all cut positions](science/hidden-cuts.md) gives the optimal reset order $\Theta(\kappa^{2/3})$ per spin. It tries to compress a whole interval and switches to shorter intervals coherently if the symmetry test fails. Every temporary bit comes from the train.
 
-[Quantum Phase Drift Capacity](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md) derives the Brownian entropy rate for these pure conditional inputs. Even with unrestricted depth, optimal Brownian residual energy per spin is asymptotic to $(\pi/2)\sqrt{\kappa}/\ln(1/\kappa)$. The ratio of the local reset cost to this benchmark tends to zero.
+[Quantum Phase Drift Capacity](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/8f6c209e8e6608a2f788737e0bb893edcaaf7826/science/pure-train.md) derives the Brownian entropy rate for these pure conditional inputs. Even with unrestricted depth, optimal Brownian residual energy per spin is asymptotic to $(\pi/2)\sqrt{\kappa}/\ln(1/\kappa)$. The ratio of the local reset cost to this benchmark tends to zero.
 
 ## Read the argument
 

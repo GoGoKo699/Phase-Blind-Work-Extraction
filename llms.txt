@@ -13,6 +13,6 @@ Start with [the physical question and operating limits](README.md). Use the foll
 - [Check attribution](references/RELATED_WORK.md) for inherited techniques and the distinction from earlier work.
 - [Reproduce finite cases](verification/check.py) with the command in README.md. The program checks reversible differencing and the peak exchange on all binary words up to ten bits. At two sites it reports the corrected energy 1/2 and the raw energy 3/4. It does not simulate Dicke preparation or prove the locality bound.
 
-For a known drift law and hidden path, science/hidden-cuts.md proves the reset depth law. Use [the Brownian entropy proof](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md) for the unrestricted benchmark. The depth-constrained Brownian optimum remains open.
+For a known drift law and hidden path, science/hidden-cuts.md proves the reset depth law. Use [the Brownian entropy proof](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/8f6c209e8e6608a2f788737e0bb893edcaaf7826/science/pure-train.md) for the unrestricted benchmark. The depth-constrained Brownian optimum remains open.
 
 Reproduction instructions — verification/README.md and verification/check_cuts.py
