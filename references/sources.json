@@ -18,5 +18,13 @@
  {
   "title": "Quantum Computation and Quantum Information",
   "url": "https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf"
+ },
+ {
+  "title": "The Theory of Quantum Information",
+  "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf"
+ },
+ {
+  "title": "How much entropy does a pure equatorial train acquire?",
+  "url": "https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md"
  }
 ]

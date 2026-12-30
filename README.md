@@ -14,11 +14,20 @@ A circuit can split the chain into blocks of length proportional to d, undo a Di
 
 The score is mean energy removed by an externally driven unitary. There is no heat bath, measurement, phase label, feedback or guarantee of a deterministic work payment.
 
+## What if the phase changes along the chain?
+
+Brownian phase drift and occasional resets can agree on every set of three spins. They still leave very different amounts of energy. Take a uniform first phase, Brownian variance κ per step and reset probability $1-e^{-\kappa/2}$. Keep the trajectory hidden and take chain length to infinity before sending κ to zero.
+
+At depth proportional to $\kappa^{-2/3}$, [one reversible circuit for all cut positions](science/hidden-cuts.md) gives the optimal reset order $\Theta(\kappa^{2/3})$ per spin. It tries to compress a whole interval and switches to shorter intervals coherently if the symmetry test fails. Every temporary bit comes from the train.
+
+[Quantum Phase Drift Capacity](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/d241ff775add3c29538617bf86ab8375fd0f71a9/science/pure-train.md) derives the Brownian entropy rate for these pure conditional inputs. Even with unrestricted depth, optimal Brownian residual energy per spin is asymptotic to $(\pi/2)\sqrt{\kappa}/\ln(1/\kappa)$. The ratio of the local reset cost to this benchmark tends to zero.
+
 ## Read the argument
 
 1. [The common phase and the global benchmark](science/phase.md)
 2. [A local record of an unknown phase](science/proof.md)
 3. [Exact discharge on each block](science/blocks.md)
+4. [Discharging a train with hidden resets](science/hidden-cuts.md)
 
 [Learning route and 30 milestones](learning/README.md) · [Sources and scope](references/RELATED_WORK.md) · [Reading guide](llms.txt)
 
@@ -28,9 +37,10 @@ Run [the test program](verification/check.py) from the repository root with Pyth
 
 ~~~sh
 python3 -B verification/check.py
+python3 -B verification/check_cuts.py
 ~~~
 
-The program checks reversible differencing and the peak exchange on all binary words up to ten bits. At two sites it reports the corrected energy 1/2 and the raw energy 3/4. It does not simulate Dicke preparation or prove the locality bound.
+The [single-cut checks](verification/README.md) test projection on every cut in nine spins and verify how the circuit borrows workspace. The original program checks reversible differencing and the peak exchange on all binary words up to ten bits. At two sites it reports the corrected energy 1/2 and the raw energy 3/4. It does not simulate Dicke preparation or prove the locality bound.
 
 ## Purpose and contact
 
