@@ -42,6 +42,12 @@ python3 -B verification/check_cuts.py
 
 The [single-cut checks](verification/README.md) test projection on every cut in nine spins and verify how the circuit borrows workspace. The original program checks reversible differencing and the peak exchange on all binary words up to ten bits. At two sites it reports the corrected energy 1/2 and the raw energy 3/4. It does not simulate Dicke preparation or prove the locality bound.
 
+## Discharging spins with an unknown axis
+
+For fixed positive finite temperature, depth d on a line incurs worst-axis mean energy regret of order n ln(d)/(βd) when d grows sublinearly. The circuit uses physical inputs for all its workspace.
+
+[Derivation](science/local-discharge.md) · [Unknown-Axis-Ergotropy](https://github.com/GoGoKo699/Unknown-Axis-Ergotropy)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

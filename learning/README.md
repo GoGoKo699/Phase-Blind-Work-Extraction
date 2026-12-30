@@ -84,4 +84,10 @@ The preparation and passive limit must be clear before a locality bound has mean
 
 **M30 · Can matching three-spin data fix the work yield?** Combine M18 and M26–M29. Weight the zero-, one- and multiple-cut costs, then invert binary entropy for the Brownian train. State the limit order and distinguish mean extraction from deterministic work. [Separation](../science/hidden-cuts.md) · [Entropy benchmark](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/8f6c209e8e6608a2f788737e0bb893edcaaf7826/science/pure-train.md)
 
+**Application.** Reverse a middle light cone, then compare sharp counts with a smooth pointer made from the input spins. [Check the argument](../science/local-discharge.md).
+
 [Overview](../README.md) · [Research sources](../references/RELATED_WORK.md) · [Finite checks](../verification/check.py)
+
+## Discharging spins with an unknown axis
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, Chapters 5 and 7. Reverse a middle light cone, then compare sharp counts with a smooth pointer made from the input spins. Then follow the [joint argument](../science/local-discharge.md).
